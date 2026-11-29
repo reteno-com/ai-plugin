@@ -6,19 +6,18 @@
   },
   "metadata": {
     "description": "Reteno skills and tools for Claude Code",
-    "version": "0.4.1"
+    "version": "0.5.0"
   },
   "plugins": [
     {
       "name": "reteno",
       "source": "./",
       "description": "Reteno email creation, editing, localization, images, analytics, deliverability, Business Profile updates, segments and workflows",
-      "version": "0.4.1",
+      "version": "0.5.0",
       "category": "marketing",
       "tags": [
         "reteno",
         "email",
-        "funnel",
         "marketing",
         "deliverability",
         "analytics"

@@ -1,84 +1,28 @@
 # Reteno AI Plugin
 
-This repository contains installable releases of the Reteno plugin.
+Use your Reteno account in Claude Code or Codex. Version 0.5.0 ships eight Markdown skills. The client calls Reteno over MCP for email editing, workflow edits, analytics and other account operations. The plugin requires no local Python, Node.js or browser installation.
 
-Reteno 0.4.1 packages the same skills and compiled SDKs for Codex and Claude Code. It uses the
-host's authenticated Reteno MCP connection; local helpers do not need agent tokens, private
-repositories, publisher proxies or control-plane sessions.
+## Install or update
 
-## Changes in 0.4.1
+- **Claude Code** — Run `claude plugin marketplace add reteno-com/ai-plugin` and `claude plugin install reteno@reteno-plugins`. For an existing install, run `claude plugin marketplace update reteno-plugins` and `claude plugin update reteno@reteno-plugins`, then start a new session. Open `/mcp` to sign in to Reteno if prompted.
+- **Codex** — Run `codex plugin marketplace add reteno-com/ai-plugin` and `codex plugin add reteno@reteno-plugins`, or use the plugin marketplace in the app. For an existing installation, refresh the marketplace and install the updated plugin. Start a new session and complete Reteno sign-in if prompted.
+- **Connection** — The plugin uses `https://mcp.reteno.com/`. If you configured the server manually, use this URL and refresh your client's tool list. Ask “Which Reteno organization am I connected to?” to check the connection.
 
-- Correct system-option values, organization-local activity date boundaries and cross-channel
-  activity validation in dynamic segments and audience counts.
-- Bundle stable email SDK 0.2.22 with intentional inline CSS edits and saved-style verification.
-- Resolve saved modules by visible UID while using the matched numeric ID for placement.
-- Use workflow-level analytics for workflow totals and label open rates derived from counts.
-- Apply single relative Timer changes with focused instructions, guarded saves and graph checks.
+## Skills
 
-## Features
-
-| Skill | Capabilities |
+| Skill | What you can do |
 | --- | --- |
-| `reteno-email-editor` | HTML edits/localization with token and responsive-markup protection; all-language cloning, sender/Reply-To preservation, saved modules and 17 Fiteno templates |
-| `email-model-editor` | Native structure/style/content and preheader edits, base/target merging and saved desktop/mobile verification |
-| `email-from-reference` | Native email creation and explicit rebuilds from authorized references, supplied images and Reteno image jobs |
-| `email-deliverability` | DKIM/CNAME, enforced DMARC, envelope-domain SPF and mandatory custom link-domain checks; missing evidence stays unavailable |
-| `reteno-analytics` | Messaging/events, export date sharding with partial results, and audience analytics; exact active-workflow count remains limited |
-| `segment-designer` | Validated dynamic segments and unsaved audience counts using live account definitions |
-| `workflow-designer` | SDK edits and inactive workflow creation/cloning with hash preconditions and verified saves |
-| `business-profile` | Existing profile reads and scoped updates from supplied information/files/account emails; no website extraction |
-| `web-funnel-analyzer` | Existing Playwright onboarding-funnel capture, stopping at email collection |
-
-Reteno only. Viber and Telegram channels are excluded. The plugin does not send, schedule or
-activate campaigns as part of authoring. Supplied-image hosting does not trigger paid generation.
-
-## Install
-
-Claude Code:
-
-```text
-/plugin marketplace add reteno-com/ai-plugin
-/plugin install reteno@reteno-plugins
-```
-
-Skills use `/reteno:<skill-name>`. Complete OAuth in `/mcp` for `reteno`.
-
-Codex: add this repository as a plugin marketplace and install `reteno@reteno-plugins`. The
-repository includes `.agents/plugins/marketplace.json` and the `.codex-plugin/plugin.json`
-manifest. Complete Reteno OAuth on installation or first use.
-
-Requirements: Python 3.11+, Node.js 20.18.1+. Install `requirements.txt` in the Python
-environment used by the host's helper commands for trusted HTTPS transfers and deliverability.
-Funnel capture additionally uses `requirements-funnel.txt`
-and a Playwright Chromium installation. Run `python3 scripts/doctor.py` to inspect prerequisites.
-Compiled SDKs and editor validation rules ship in `packages/`; no npm install is required.
+| Email from reference | Create an editable email from a brief, supplied assets or an existing design. |
+| Email model editor | Edit copy, links, images, layout and synced modules. Check desktop and mobile previews. |
+| Reteno email editor | Translate a language variant, duplicate an email family or import a Fiteno template by slug. |
+| Email deliverability | Check sending domains, DNS authentication, tracking domains and TLS. |
+| Reteno analytics | Summarize messaging or event performance and count contacts matching an audience. |
+| Segment designer | Inspect a saved segment or create and update a dynamic audience using account definitions. |
+| Workflow designer | Inspect and edit a workflow, duplicate its graph or create a paused workflow. |
+| Business Profile | Read and update brand information while preserving fields outside the request. |
 
 ## Data and external services
 
-Reteno requires an authorized account connection at `https://mcp.reteno.com`. The skills request
-only the records, content and operations needed for the user's task. They can read customer and
-campaign data and save authorized changes to Reteno. They do not require full conversation history.
+Reteno OAuth grants access to the selected organization. The skills read the requested account data and can save changes within the connected user's permissions. For preview and file requests, the client may open a hosted URL returned by Reteno. Deliverability checks query public DNS and TLS for the relevant domains from Reteno's service.
 
-Some helpers also make network requests outside the declared MCP connection:
-
-- **Authorized file transfers:** helpers download exports, models, previews and images and upload
-  prepared files using the HTTPS URLs returned by Reteno or explicitly supplied for the task.
-- **Deliverability checks:** the audit helper queries public DNS and checks TLS on the relevant
-  sending or tracking domains. These requests disclose the queried domain and normal connection
-  metadata to the contacted resolver or host.
-- **Funnel analysis:** Playwright opens the user-selected website and walks its quiz with synthetic
-  default answers, stopping at email collection. The website receives normal browser requests and
-  the answers submitted during that navigation. Screenshots and visible DOM text are saved locally.
-  Text embedded in images or canvases is not transcribed. The helper does not upload screenshots
-  to a transcription service or use an API key from the user's environment.
-
-The bundle also runs packaged Python and Node.js helpers locally in the host environment. Local
-exports, screenshots and working files remain in that workspace until its owner or host removes them.
-Reteno-held customer data follows the applicable customer agreement, DPA and documented instructions;
-retention can exceed 30 days. External providers and the AI client apply their own service terms and
-settings to their copies.
-
-See the [Reteno privacy policy](https://reteno.com/privacy-policy),
-[Data Processing Agreement](https://reteno.com/dpa), and
-[OpenAI privacy information](https://openai.com/policies/privacy-policy/).
-
+Reteno processes customer data under the applicable customer agreement and data processing terms. Retention can exceed 30 days. The AI client applies its own terms and settings to the content it receives. [Reteno privacy policy](https://reteno.com/privacy-policy) · [Data Processing Agreement](https://reteno.com/dpa)

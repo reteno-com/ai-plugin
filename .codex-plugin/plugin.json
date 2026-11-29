@@ -1,6 +1,6 @@
 {
   "name": "reteno",
-  "version": "0.4.1",
+  "version": "0.5.0",
   "description": "Reteno email creation, editing, localization, images, analytics, deliverability, Business Profile updates, segments and workflows",
   "author": {
     "name": "Reteno",
@@ -13,7 +13,6 @@
   "keywords": [
     "reteno",
     "email",
-    "funnel",
     "marketing",
     "mcp"
   ],
@@ -22,7 +21,7 @@
   "interface": {
     "displayName": "Reteno",
     "shortDescription": "Reteno's AI agent. Less clicking, more doing.",
-    "longDescription": "Work with Reteno emails, images, analytics, deliverability, business profiles, segments and inactive workflows using validated local SDKs and your authenticated Reteno connection.",
+    "longDescription": "Work with Reteno emails, images, analytics, deliverability, business profiles, segments and inactive workflows through Reteno MCP and your authenticated Reteno connection.",
     "developerName": "Reteno",
     "category": "Marketing",
     "capabilities": [
