@@ -1,7 +1,7 @@
 {
   "name": "reteno",
-  "description": "Reteno email creation, editing, localization, analytics, deliverability, Business Profile updates, segments and workflows",
-  "version": "0.5.1",
+  "description": "Reteno email creation, editing, localization, image generation and editing, analytics, deliverability, Business Profile updates, segments and workflows",
+  "version": "0.5.2",
   "author": {
     "name": "Reteno",
     "email": "dev@reteno.com"
@@ -19,7 +19,7 @@
   "mcpServers": {
     "reteno": {
       "type": "http",
-      "url": "https://mcp.reteno.com/claude",
+      "url": "https://mcp.reteno.com/",
       "timeout": 660000
     }
   }

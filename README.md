@@ -1,12 +1,14 @@
 # Reteno AI Plugin
 
-Use your Reteno account in Claude Code or Codex. Version 0.5.1 ships eight Markdown skills. The client calls Reteno over MCP for email editing, workflow edits, analytics and other account operations. The plugin requires no local Python, Node.js or browser installation.
+Use your Reteno account in Claude Code or Codex. GitHub release 0.5.2 ships eight Markdown skills. The client calls Reteno over MCP for email editing, workflow edits, analytics and other account operations. The plugin requires no local Python, Node.js or browser installation.
 
 ## Install or update
 
 - **Claude Code** — Run `claude plugin marketplace add reteno-com/ai-plugin` and `claude plugin install reteno@reteno-plugins`. For an existing install, run `claude plugin marketplace update reteno-plugins` and `claude plugin update reteno@reteno-plugins`, then start a new session. Open `/mcp` to sign in to Reteno if prompted.
 - **Codex** — Run `codex plugin marketplace add reteno-com/ai-plugin` and `codex plugin add reteno@reteno-plugins`, or use the plugin marketplace in the app. For an existing installation, refresh the marketplace and install the updated plugin. Start a new session and complete Reteno sign-in if prompted.
-- **Connection** — Claude connects to `https://mcp.reteno.com/claude`. Codex connects to `https://mcp.reteno.com/` and includes image generation, image editing and image job status. If you configured MCP manually, use your client's URL and refresh the tool list. Ask “Which Reteno organization am I connected to?” to check the connection.
+- **Connection** — In version 0.5.2, both clients connect to `https://mcp.reteno.com/` for the full tool list, including image generation, image editing and image job status. If you configured MCP manually, use this URL and refresh the tool list. Ask “Which Reteno organization am I connected to?” to check the connection.
+
+The separate Claude Directory package uses version 0.5.1 at `https://mcp.reteno.com/claude` and excludes the three image tools. [Directory package](https://github.com/reteno-com/ai-plugin/tree/claude-v0.5.1)
 
 ## Skills
 

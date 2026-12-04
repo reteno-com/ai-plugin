@@ -1,11 +1,11 @@
 {
   "files": {
     ".agents/plugins/marketplace.json": "19efcfca585b49b8ef45cc87d06e569441215b6be4eaf593807d1615f30e63f7",
-    ".claude-plugin/marketplace.json": "14c3860c0f149d63beef3dd37d66b8f4d82ff2aa7a2ffa3a3a084058efcb3af1",
-    ".claude-plugin/plugin.json": "49386d7fab347d34be00e44d5857c4e2efa6a840389d3a8a38ea2216709b6efe",
-    ".codex-plugin/plugin.json": "5ac60e85146065da301d537b649a74788e4e7e7949b9329770a2d302b9d62f30",
+    ".claude-plugin/marketplace.json": "d05f2d862e561edafe032107d329e9f7b75c70710543a35eda41fa5bd68b0165",
+    ".claude-plugin/plugin.json": "c1a9cbb3f5aed3e83e74ba6657c8e35331e9198444558e6e3ccc1e37331909f1",
+    ".codex-plugin/plugin.json": "fd241ae654731779212476a7e14971d316bd99064571ff44238f623391b4eb62",
     ".mcp.json": "61ef05b59b610c984c4c49b81733167c20e3ee390f2e2a0c400e89a694aab116",
-    "README.md": "2e1adc6c55b632ddf7992b7881816e3cf5b28d51209f8b4d112d09c75462430c",
+    "README.md": "dbcc7ed799f159d325235d957e5e1c24692261e0ae0720105e0201326469393f",
     "assets/icon.png": "176b23ad0bfd9bca35e4b5809edf6d299331ad4037ebd9ed7b3020d5d3487691",
     "assets/logo.png": "176b23ad0bfd9bca35e4b5809edf6d299331ad4037ebd9ed7b3020d5d3487691",
     "skills/business-profile/SKILL.md": "b59ae9b2d5488709d5b2dcff9c19738f9b15884b760b6e739e359d6a7f563790",
@@ -19,5 +19,5 @@
     "skills/workflow-designer/methods.md": "2d72e89c806ccaec2e40cb396c6949e521f11f92e5e73042187553209b7af891"
   },
   "schemaVersion": 1,
-  "version": "0.5.1"
+  "version": "0.5.2"
 }
