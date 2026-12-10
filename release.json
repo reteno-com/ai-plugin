@@ -1,8 +1,7 @@
 {
   "files": {
-    ".claude-plugin/icon.png": "176b23ad0bfd9bca35e4b5809edf6d299331ad4037ebd9ed7b3020d5d3487691",
     ".claude-plugin/marketplace.json": "14c3860c0f149d63beef3dd37d66b8f4d82ff2aa7a2ffa3a3a084058efcb3af1",
-    ".claude-plugin/plugin.json": "c9c61d62548e7544cf5ba27c7a897f000f7adeab4bb2829c5ddb80da295d6d55",
+    ".claude-plugin/plugin.json": "0d8ccc0512abaeb3d124aaac7b69aac3b93ec7fc02c5fd948e3915c2c43e790f",
     ".mcp.json": "41b8ad88cef4fcd8f4ef4f0ce850dd4731d6e5c250cb13d6781203924d3c1947",
     "README.md": "2e1adc6c55b632ddf7992b7881816e3cf5b28d51209f8b4d112d09c75462430c",
     "skills/business-profile/SKILL.md": "b59ae9b2d5488709d5b2dcff9c19738f9b15884b760b6e739e359d6a7f563790",
