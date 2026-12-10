@@ -1,11 +1,10 @@
 {
   "files": {
+    ".claude-plugin/icon.png": "176b23ad0bfd9bca35e4b5809edf6d299331ad4037ebd9ed7b3020d5d3487691",
     ".claude-plugin/marketplace.json": "14c3860c0f149d63beef3dd37d66b8f4d82ff2aa7a2ffa3a3a084058efcb3af1",
-    ".claude-plugin/plugin.json": "49386d7fab347d34be00e44d5857c4e2efa6a840389d3a8a38ea2216709b6efe",
+    ".claude-plugin/plugin.json": "c9c61d62548e7544cf5ba27c7a897f000f7adeab4bb2829c5ddb80da295d6d55",
     ".mcp.json": "41b8ad88cef4fcd8f4ef4f0ce850dd4731d6e5c250cb13d6781203924d3c1947",
     "README.md": "2e1adc6c55b632ddf7992b7881816e3cf5b28d51209f8b4d112d09c75462430c",
-    "assets/icon.png": "176b23ad0bfd9bca35e4b5809edf6d299331ad4037ebd9ed7b3020d5d3487691",
-    "assets/logo.png": "176b23ad0bfd9bca35e4b5809edf6d299331ad4037ebd9ed7b3020d5d3487691",
     "skills/business-profile/SKILL.md": "b59ae9b2d5488709d5b2dcff9c19738f9b15884b760b6e739e359d6a7f563790",
     "skills/email-deliverability/SKILL.md": "e7b3b4bf9ee525f2feb0e3ddb409b8f881aed4c6816e1caf101da47c6fe41b60",
     "skills/email-from-reference/SKILL.md": "4f2e1788ac2b64155dc0157bbcfbf4292c570974afd7c5aecbdf72948f1f9d05",
