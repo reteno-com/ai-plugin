@@ -1,8 +1,7 @@
 {
   "name": "reteno-plugins",
   "owner": {
-    "name": "Reteno",
-    "email": "dev@reteno.com"
+    "name": "Reteno"
   },
   "metadata": {
     "description": "Reteno skills and tools for Claude Code",

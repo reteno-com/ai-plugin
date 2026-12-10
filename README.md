@@ -1,12 +1,6 @@
 # Reteno AI Plugin
 
-Use your Reteno account in Claude Code or Codex. Version 0.5.1 ships eight Markdown skills. The client calls Reteno over MCP for email editing, workflow edits, analytics and other account operations. The plugin requires no local Python, Node.js or browser installation.
-
-## Install or update
-
-- **Claude Code** — Run `claude plugin marketplace add reteno-com/ai-plugin` and `claude plugin install reteno@reteno-plugins`. For an existing install, run `claude plugin marketplace update reteno-plugins` and `claude plugin update reteno@reteno-plugins`, then start a new session. Open `/mcp` to sign in to Reteno if prompted.
-- **Codex** — Run `codex plugin marketplace add reteno-com/ai-plugin` and `codex plugin add reteno@reteno-plugins`, or use the plugin marketplace in the app. For an existing installation, refresh the marketplace and install the updated plugin. Start a new session and complete Reteno sign-in if prompted.
-- **Connection** — Claude connects to `https://mcp.reteno.com/claude`. Codex connects to `https://mcp.reteno.com/` and includes image generation, image editing and image job status. If you configured MCP manually, use your client's URL and refresh the tool list. Ask “Which Reteno organization am I connected to?” to check the connection.
+Use your Reteno account in Claude. Version 0.5.1 ships eight Markdown skills. Claude calls Reteno over MCP for email editing, workflow edits, analytics and other account operations. Sign in to Reteno when Claude asks, then ask “Which Reteno organization am I connected to?” to check the connection.
 
 ## Skills
 
@@ -23,6 +17,6 @@ Use your Reteno account in Claude Code or Codex. Version 0.5.1 ships eight Markd
 
 ## Data and external services
 
-Reteno OAuth grants access to the selected organization. The skills read the requested account data and can save changes within the connected user's permissions. For preview and file requests, the client may open a hosted URL returned by Reteno. Deliverability checks query public DNS and TLS for the relevant domains from Reteno's service.
+Reteno OAuth grants access to the selected organization. The skills read the requested account data and can save changes within the connected user's permissions. For preview and file requests, Claude may open a hosted link returned by Reteno. Deliverability checks query public DNS and TLS for the relevant domains from Reteno's service.
 
 Reteno processes customer data under the applicable customer agreement and data processing terms. Retention can exceed 30 days. The AI client applies its own terms and settings to the content it receives. [Reteno privacy policy](https://reteno.com/privacy-policy) · [Data Processing Agreement](https://reteno.com/dpa)
