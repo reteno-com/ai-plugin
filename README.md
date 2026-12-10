@@ -1,4 +1,4 @@
-# Reteno AI Plugin
+# Reteno plugin for Claude
 
 Use your Reteno account in Claude. Version 0.5.1 ships eight Markdown skills. Claude calls Reteno over MCP for email editing, workflow edits, analytics and other account operations. Sign in to Reteno when Claude asks, then ask “Which Reteno organization am I connected to?” to check the connection.
 
