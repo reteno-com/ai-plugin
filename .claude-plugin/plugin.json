@@ -1,13 +1,13 @@
 {
   "name": "reteno",
   "description": "Reteno email creation, editing, localization, analytics, deliverability, Business Profile updates, segments and workflows",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "author": {
     "name": "Reteno"
   },
   "homepage": "https://github.com/reteno-com/ai-plugin",
   "repository": "https://github.com/reteno-com/ai-plugin",
-  "icon": ".claude-plugin/icon.png",
+  "icon": "./assets/icon.png",
   "privacyPolicyUrl": "https://reteno.com/privacy-policy",
   "license": "UNLICENSED",
   "keywords": [
