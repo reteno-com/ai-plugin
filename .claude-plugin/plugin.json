@@ -7,7 +7,7 @@
   },
   "homepage": "https://github.com/reteno-com/ai-plugin",
   "repository": "https://github.com/reteno-com/ai-plugin",
-  "icon": "./assets/icon.png",
+  "icon": "./assets/icon.svg",
   "privacyPolicyUrl": "https://reteno.com/privacy-policy",
   "license": "UNLICENSED",
   "keywords": [
